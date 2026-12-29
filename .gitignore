@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+.idea/
+sandbox/
+my_office_db
+inventory_report_*.xlsx
+!examples/*.xlsx
